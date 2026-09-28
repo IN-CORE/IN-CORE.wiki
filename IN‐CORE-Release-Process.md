@@ -1,8 +1,3 @@
-_Canonical release process for IN-CORE repositories. Copy onto each repository's wiki as_
-_the page **Release Process**, alongside that repo's own short page (listed at the_
-_[bottom](#per-repository-pages)). Companions: [CONTRIBUTING.md](https://github.com/IN-CORE/IN-CORE/blob/main/CONTRIBUTING.md)_
-_(how to contribute a change)_
-
 | | |
 | --- | --- |
 | **[Part 1: Conventions](#part-1-conventions)** | [Scope](#scope) · [Branches](#branches) · [Versions](#versions) · [CHANGELOG](#changelog) · [Tags and artifacts](#tags-and-artifacts) |
