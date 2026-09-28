@@ -325,12 +325,6 @@ Two traps:
 
 **Adding a component:** add it to `tags.json` and run `./update.sh`, it will `git submodule add` anything missing. `maestro-service` is released but **not** tracked here, so it is pinned by no platform release.
 
-## Per-repository pages
-
-_Short pages recording each repo's specifics — version file, artifacts, branch form, traps._
-
-[pyincore](pyincore.md) · [pyincore-viz](pyincore-viz.md) · [pyincore-data](pyincore-data.md) · [pyincore-incubator](pyincore-incubator.md) · [incore-services](incore-services.md) · [incore-auth](incore-auth.md) · [plotting-service](plotting-service.md) · [maestro-service](maestro-service.md) · [incore-ui](incore-ui.md) · [incore-studio](incore-studio.md) · [incore-lab](incore-lab.md) · [incore-docs](incore-docs.md) · [incore-helm](incore-helm.md) · [IN-CORE](IN-CORE.md)
-
 ---
 
 ## Known inconsistencies
