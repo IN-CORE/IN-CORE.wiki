@@ -15,8 +15,6 @@ _(how to contribute a change)_
 
 ## Scope
 
-**If a repository has both `develop` and `main`, it follows this process. 
-
 | Repositories | Published as |
 | --- | --- |
 | pyincore, pyincore-viz, pyincore-data, pyincore-incubator | conda + PyPI |
@@ -148,6 +146,21 @@ hand.
 
 > ⚠️ `incore-auth` and `incore-helm` tag **without** the `v` prefix — see
 > [Known inconsistencies](#known-inconsistencies).
+
+### Making the release on GitHub
+
+On the repo's **Releases** page → **Draft a new release**:
+
+1. **Choose a tag**: type the new tag (`v1.23.0`) and pick *Create new tag:... on publish*. Don't push the tag beforehand; let the release create it.
+2. **Target** is the branch being released: `release-1.23.0` for a candidate, `main` for the final release.
+3. **Title**: the tag name.
+4. **Description**: paste the CHANGELOG section for this version.
+5. **Set as a pre-release** : tick for a candidate, leave clear for a final release.
+6. **Publish release.**
+
+> **Pushing a tag is not enough.** The publish workflows fire on
+> `on: release: types: [published]`, so a bare `git push --tags` creates the tag and
+> publishes nothing. It has to be a published GitHub release.
 
 ### Release candidates
 
